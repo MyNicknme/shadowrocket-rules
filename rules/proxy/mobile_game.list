@@ -1,13 +1,13 @@
-# ══════════════════════════════════════════
-# SUPERCELL
-# Clash of Clans
-# Clash Royale
-# Brawl Stars
-# Hay Day
-# Boom Beach
-# Squad Busters
-# ══════════════════════════════════════════
+# NAME: Mobile Games — PROXY
+# UPDATED: 2026-12-09
+# Этот список стоит выше ads.list в конфиге.
+# doubleclick.net, googleads.g.doubleclick.net и admob.com убраны:
+# иначе правило REJECT для doubleclick.net из ads.list не работало.
+# Если в играх перестанут засчитываться награды за рекламу,
+# верните DOMAIN-SUFFIX,doubleclick.net
 
+# Supercell (Clash of Clans, Clash Royale, Brawl Stars,
+# Hay Day, Boom Beach, Squad Busters)
 DOMAIN-SUFFIX,supercell.com
 DOMAIN-SUFFIX,supercell.net
 DOMAIN-SUFFIX,supercellgame.com
@@ -17,36 +17,7 @@ DOMAIN-SUFFIX,clashroyale.com
 DOMAIN-SUFFIX,brawlstarsgame.com
 DOMAIN-SUFFIX,boombeach.com
 
-# Supercell ID
-DOMAIN,id.supercell.com
-
-# Marketing / Reward Ads
-DOMAIN,init.mkt.supercell.com
-DOMAIN,report.mkt.supercell.com
-
-# Game servers
-DOMAIN,game.haydaygame.com
-
-# ══════════════════════════════════════════
-# APPLOVIN
-# ══════════════════════════════════════════
-
-DOMAIN-SUFFIX,applvn.com
+# Рекламные сети игр (Reward Ads)
 DOMAIN-SUFFIX,applovin.com
-
-# ══════════════════════════════════════════
-# UNITY ADS
-# ══════════════════════════════════════════
-
+DOMAIN-SUFFIX,applvn.com
 DOMAIN-SUFFIX,unity3d.com
-DOMAIN-SUFFIX,unityads.unity3d.com
-DOMAIN-SUFFIX,mediation.unity3d.com
-DOMAIN,o-sdk.mediation.unity3d.com
-
-# ══════════════════════════════════════════
-# GOOGLE MOBILE ADS
-# ══════════════════════════════════════════
-
-DOMAIN-SUFFIX,admob.com
-DOMAIN-SUFFIX,googleads.g.doubleclick.net
-DOMAIN-SUFFIX,doubleclick.net
