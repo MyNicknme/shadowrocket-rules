@@ -1,18 +1,9 @@
 # NAME: Apple IP Fallback — DIRECT
-# UPDATED: 2026-08-24
-# PURPOSE: Apple IP infrastructure fallback
-#
-# Used after Apple domain / User-Agent rules.
-# no-resolve prevents unnecessary DNS lookups.
+# UPDATED: 2026-12-09
+# Срабатывает после apple_domains.list.
+# no-resolve: правила не запускают DNS-запрос для доменов.
 
-########################
-# Apple primary network
-########################
 IP-CIDR,17.0.0.0/8,no-resolve
-
-########################
-# Apple additional networks
-########################
 IP-CIDR,63.92.224.0/19,no-resolve
 IP-CIDR,65.199.22.0/23,no-resolve
 IP-CIDR,139.178.128.0/18,no-resolve
