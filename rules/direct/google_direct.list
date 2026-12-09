@@ -1,53 +1,33 @@
 # NAME: Google Core Services
-# UPDATED: 2026-08-24
-# PURPOSE: Google Search & core services DIRECT
+# UPDATED: 2026-12-09
+# YouTube здесь намеренно нет: youtube.list выше и идет через PROXY.
 #
-# YouTube intentionally NOT included.
-# youtube.list has higher priority and goes through PROXY.
+# ВНИМАНИЕ: accounts.google.com идет напрямую, а YouTube и многие
+# другие сервисы Google через прокси. Если Google просит
+# подтвердить вход, перенесите accounts.google.com и
+# myaccount.google.com в PROXY (правило выше этого списка).
 
-########################
-# Search / main
-########################
 DOMAIN,google.com
 DOMAIN,www.google.com
 DOMAIN,www.google.ru
 DOMAIN-SUFFIX,google.ru
 
-########################
-# Account / auth
-########################
 DOMAIN,accounts.google.com
 DOMAIN,myaccount.google.com
 DOMAIN-SUFFIX,pki.goog
 
-########################
-# Gmail
-########################
 DOMAIN-SUFFIX,gmail.com
 DOMAIN-SUFFIX,googlemail.com
 
-########################
-# Drive / Docs
-########################
 DOMAIN,drive.google.com
 DOMAIN,docs.google.com
 DOMAIN,sheets.google.com
 DOMAIN,slides.google.com
 
-########################
-# Maps / navigation
-########################
 DOMAIN,maps.google.com
 DOMAIN-SUFFIX,waze.com
 
-########################
-# Google static / user content
-########################
 DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,googleusercontent.com
 
-########################
-# CAPTCHA
-########################
 DOMAIN-SUFFIX,recaptcha.net
-DOMAIN-SUFFIX,recaptcha-cn.net
