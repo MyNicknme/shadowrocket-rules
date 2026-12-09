@@ -1,12 +1,9 @@
 # NAME: China Services
-# UPDATED: 2026-08-24
-# PURPOSE: Critical China services DIRECT
-#
-# Alibaba / Alipay / Tencent / WeChat / Poizon (Dewu)
+# UPDATED: 2026-12-09
+# Убраны USER-AGENT (не работают в HTTPS) и DOMAIN-KEYWORD,dewu
+# (слишком широкий, dewu.com уже есть выше).
 
-########################
-# 1. Alibaba Group
-########################
+# Alibaba Group
 DOMAIN-SUFFIX,alibaba.com
 DOMAIN-SUFFIX,alicdn.com
 DOMAIN-SUFFIX,aliyun.com
@@ -17,9 +14,7 @@ DOMAIN-SUFFIX,tbcache.com
 DOMAIN-SUFFIX,tbcdn.com
 DOMAIN-SUFFIX,mmstat.com
 
-########################
-# 2. Alipay / Ant Group
-########################
+# Alipay / Ant Group
 DOMAIN-SUFFIX,alipay.com
 DOMAIN-SUFFIX,alipay.cn
 DOMAIN-SUFFIX,alipay.com.cn
@@ -37,16 +32,10 @@ DOMAIN-SUFFIX,alipaydev.com
 DOMAIN-SUFFIX,alipaymo.com
 DOMAIN-SUFFIX,zamcs.com
 
-DOMAIN,globalmapi.alipay.com
-DOMAIN,mapi.alipay.com
-
 # Alibaba Cloud
 IP-ASN,37963,no-resolve
 
-########################
-# 3. Tencent Ecosystem
-# WeChat / QQ / Tenpay
-########################
+# Tencent / WeChat / QQ / Tenpay
 DOMAIN-SUFFIX,wechat.com
 DOMAIN-SUFFIX,weixin.com
 DOMAIN-SUFFIX,wechatpay.com
@@ -54,18 +43,13 @@ DOMAIN-SUFFIX,weixinbridge.com
 DOMAIN-SUFFIX,wechatos.net
 DOMAIN-SUFFIX,servicewechat.com
 DOMAIN-SUFFIX,tenpay.com
-
 DOMAIN-SUFFIX,qq.com
 DOMAIN-SUFFIX,gtimg.com
 DOMAIN-SUFFIX,qlogo.cn
 DOMAIN-SUFFIX,qpic.cn
-
-# Tencent infrastructure
 IP-ASN,132203,no-resolve
 
-########################
-# 4. Poizon / Dewu
-########################
+# Poizon / Dewu
 DOMAIN-SUFFIX,dewu.com
 DOMAIN-SUFFIX,poizon.com
 DOMAIN-SUFFIX,izhuang.com
@@ -77,24 +61,10 @@ DOMAIN-SUFFIX,duapp.net
 DOMAIN-SUFFIX,dewu-inc.com
 DOMAIN-SUFFIX,dewucdn.com
 DOMAIN-SUFFIX,95fenapp.com
-
 DOMAIN-KEYWORD,shizhuang
 DOMAIN-KEYWORD,poizon
-DOMAIN-KEYWORD,dewu
 
-USER-AGENT,Poizon*
-USER-AGENT,Dewu*
-USER-AGENT,DuApp*
-
-########################
-# 5. Misc China / Auth
-########################
+# Misc China / Auth
 DOMAIN-SUFFIX,ifaa.org.cn
 DOMAIN-SUFFIX,sinopayment.com.cn
 DOMAIN-SUFFIX,slife.xy-asia.com
-
-########################
-# 6. WeChat User-Agent
-########################
-USER-AGENT,MicroMessenger*
-USER-AGENT,WeChat*
