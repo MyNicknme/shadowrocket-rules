@@ -1,69 +1,17 @@
-# NAME: YouTube - Optimized
-# UPDATED: 2026-02-22
-# PURPOSE: YouTube / YouTube Music via Proxy (Full Support)
+# NAME: YouTube — PROXY
+# UPDATED: 2026-12-09
+# DOMAIN-KEYWORD,youtube покрывает все домены со словом youtube,
+# поэтому отдельные записи youtube.* не нужны
 
-########################
-# Core YouTube
-########################
-DOMAIN-SUFFIX,youtube.com
+DOMAIN-KEYWORD,youtube
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,yt.be
-DOMAIN-SUFFIX,youtube-nocookie.com
-DOMAIN-SUFFIX,youtubeeducation.com
-DOMAIN-SUFFIX,youtubekids.com
-DOMAIN-SUFFIX,youtubegaming.com
-
-########################
-# YouTube API & Infrastructure
-########################
-DOMAIN-SUFFIX,youtubei.googleapis.com
-DOMAIN-SUFFIX,youtube.googleapis.com
-DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com
-DOMAIN-SUFFIX,jnn-pa.googleapis.com
-DOMAIN-SUFFIX,yt-video-upload.l.google.com
-
-########################
-# Video delivery (googlevideo)
-########################
 DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,video.google.com
-
-########################
-# Images / Avatars / Content
-########################
 DOMAIN-SUFFIX,ytimg.com
 DOMAIN-SUFFIX,ggpht.com
 DOMAIN-SUFFIX,ggpht.cn
-DOMAIN-SUFFIX,ytimg.l.google.com
-DOMAIN-SUFFIX,i.ytimg.com
-DOMAIN-SUFFIX,yt3.ggpht.com
-DOMAIN-SUFFIX,yt4.ggpht.com
 DOMAIN-SUFFIX,yt3.googleusercontent.com
-
-########################
-# UI / Service Endpoints
-########################
-DOMAIN-SUFFIX,youtube-ui.l.google.com
-DOMAIN-SUFFIX,wide-youtube.l.google.com
-DOMAIN-SUFFIX,withyoutube.com
-DOMAIN-SUFFIX,returnyoutubedislikeapi.com
-
-########################
-# Fallback keyword
-########################
-DOMAIN-KEYWORD,youtube
-
-########################
-# iOS App User-Agent
-########################
-USER-AGENT,YouTube*
-USER-AGENT,YouTubeMusic*
-USER-AGENT,com.google.ios.youtube*
-USER-AGENT,com.google.ios.youtubemusic*
-
-########################
-# IP fallback (narrow)
-########################
+DOMAIN-SUFFIX,jnn-pa.googleapis.com
 IP-CIDR,172.110.32.0/21,no-resolve
 IP-CIDR,216.73.80.0/20,no-resolve
-IP-CIDR6,2620:120:e000::/40,no-resolve
