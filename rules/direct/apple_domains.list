@@ -1,43 +1,18 @@
 # NAME: Apple Domains — DIRECT
-# UPDATED: 2026-08-26
-# PURPOSE: Apple services and CDN DIRECT
+# UPDATED: 2026-12-09
+# Записи *.akadns.net / *.edgekey.net убраны: это CNAME-цели,
+# приложения их не запрашивают
 
-########################
-# Apple core
-########################
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,aaplimg.com
-
-########################
-# App Store / Media / CDN
-########################
 DOMAIN-SUFFIX,mzstatic.com
 DOMAIN-SUFFIX,cdn-apple.com
-
-########################
-# iCloud
-########################
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,icloud-content.com
 DOMAIN-SUFFIX,me.com
 DOMAIN-SUFFIX,apple-cloudkit.com
-
-########################
-# Apple DNS
-########################
+DOMAIN-SUFFIX,apple-mapkit.com
 DOMAIN-SUFFIX,apple-dns.net
+DOMAIN-SUFFIX,itunes.com
+DOMAIN-SUFFIX,apple.co
 DOMAIN,doh.dns.apple.com
-
-########################
-# Apple CDN / Akamai / EdgeKey
-########################
-DOMAIN-KEYWORD,apple-support.akadns.net
-DOMAIN-KEYWORD,apple.com.akadns.net
-DOMAIN-KEYWORD,apple.com.edgekey.net
-DOMAIN-KEYWORD,icloud.com.akadns.net
-
-########################
-# Apple additional services
-########################
-DOMAIN-KEYWORD,smp-device
-DOMAIN-KEYWORD,testflight
