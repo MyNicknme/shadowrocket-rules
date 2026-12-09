@@ -1,21 +1,12 @@
 # NAME: 2GIS Domains Direct
-# UPDATED: 2026-04-13
+# UPDATED: 2026-12-09
+# Домены .ru покрыты правилом DOMAIN-SUFFIX,ru в конфиге
 
-# Core domains
-DOMAIN-SUFFIX,2gis.ru
 DOMAIN-SUFFIX,2gis.com
 DOMAIN-SUFFIX,2gis.me
 DOMAIN-SUFFIX,2giskz.app
-
-# API & Services
-DOMAIN-KEYWORD,api.2gis
-DOMAIN-SUFFIX,platform.2gis.ru
-DOMAIN-SUFFIX,2gis.osrm.cloud
-
-# Content & Maps
-DOMAIN-SUFFIX,d-assets.2gis.ru
-DOMAIN-SUFFIX,mapgl.2gis.com
 DOMAIN-SUFFIX,2gis-cdn.com
-
-# Auth & Photos (иногда идут через внутренние сервисы)
+DOMAIN-SUFFIX,2gis.osrm.cloud
 DOMAIN-SUFFIX,dgapi.com
+# Зарубежные зоны (api.2gis.kz и т. д.)
+DOMAIN-KEYWORD,api.2gis
